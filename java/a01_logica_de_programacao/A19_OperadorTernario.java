@@ -375,7 +375,8 @@ public class A19_OperadorTernario {
      *
      * Em vez de:
      *
-     * String acesso = idade >= 18 && possuiIngresso && !bloqueado ? "Liberado" : "Negado";
+     * String acesso = idade >= 18 && possuiIngresso && !bloqueado
+     *         ? "Liberado" : "Negado";
      *
      * prefira:
      *
@@ -398,7 +399,10 @@ public class A19_OperadorTernario {
      *
      * Exemplo:
      *
-     * String conceito = nota >= 9 ? "A" : nota >= 7 ? "B" : nota >= 5 ? "C" : "D";
+     * String conceito = nota >= 9 ? "A"
+     *         : nota >= 7 ? "B"
+     *         : nota >= 5 ? "C"
+     *         : "D";
      *
      * O código compila e funciona.
      *
@@ -428,7 +432,9 @@ public class A19_OperadorTernario {
      * -------------------------------------------------------------
      * Exemplo que não compila:
      *
-     * saldo >= valor ? System.out.println("Aprovado") : System.out.println("Recusado");
+     * saldo >= valor
+     *         ? System.out.println("Aprovado")
+     *         : System.out.println("Recusado");
      *
      * O ternário precisa produzir um valor.
      *
@@ -455,7 +461,9 @@ public class A19_OperadorTernario {
      *
      * Correto:
      *
-     * System.out.println("Situação: " + (nota >= 7 ? "Aprovado" : "Reprovado"));
+     * System.out.println(
+     *         "Situação: " + (nota >= 7 ? "Aprovado" : "Reprovado")
+     * );
      */
 
 
@@ -555,7 +563,8 @@ public class A19_OperadorTernario {
 
         int idade = 20;
 
-        String situacaoIdade = idade >= 18 ? "Maior de idade" : "Menor de idade";
+        String situacaoIdade =
+                idade >= 18 ? "Maior de idade" : "Menor de idade";
 
         System.out.println("Situação: " + situacaoIdade);
 
@@ -590,7 +599,9 @@ public class A19_OperadorTernario {
 
         double percentualDesconto = clientePremium ? 0.15 : 0.05;
 
-        System.out.println("Desconto aplicado: " + (percentualDesconto * 100) + "%");
+        System.out.println(
+                "Desconto aplicado: " + (percentualDesconto * 100) + "%"
+        );
 
         /*
          * Uma variável boolean pode ser usada diretamente como
@@ -626,7 +637,9 @@ public class A19_OperadorTernario {
 
         String palavraItem = quantidadeItens == 1 ? "item" : "itens";
 
-        System.out.println("Seu carrinho possui " + quantidadeItens + " " + palavraItem);
+        System.out.println(
+                "Seu carrinho possui " + quantidadeItens + " " + palavraItem
+        );
 
         /*
          * quantidadeItens == 1 → true
@@ -648,7 +661,8 @@ public class A19_OperadorTernario {
         int primeiroValor = 42;
         int segundoValor = 57;
 
-        int maiorValor = primeiroValor > segundoValor ? primeiroValor : segundoValor;
+        int maiorValor =
+                primeiroValor > segundoValor ? primeiroValor : segundoValor;
 
         System.out.println("Maior valor: " + maiorValor);
 
@@ -669,7 +683,8 @@ public class A19_OperadorTernario {
         boolean possuiIngresso = true;
         boolean visitanteBloqueado = false;
 
-        boolean podeEntrar = idadeVisitante >= 18 && possuiIngresso && !visitanteBloqueado;
+        boolean podeEntrar =
+                idadeVisitante >= 18 && possuiIngresso && !visitanteBloqueado;
 
         String acessoEvento = podeEntrar ? "Acesso liberado" : "Acesso negado";
 
@@ -720,16 +735,23 @@ public class A19_OperadorTernario {
 
         double notaAluno = 8.0;
 
-        String conceitoAninhado = notaAluno >= 9.0 ? "A" : notaAluno >= 7.0 ? "B" : notaAluno >= 5.0 ? "C" : "D";
+        String conceitoAninhado = notaAluno >= 9.0 ? "A"
+                : notaAluno >= 7.0 ? "B"
+                : notaAluno >= 5.0 ? "C"
+                : "D";
 
-        System.out.println("Exemplo incorreto (ternário aninhado): Conceito " + conceitoAninhado);
+        System.out.println(
+                "Exemplo incorreto (ternário aninhado): Conceito "
+                        + conceitoAninhado
+        );
 
         /*
          * O resultado está correto:
          *
          * "Conceito B"
          *
-         * Porém, a linha mistura três condições e quatro resultados.
+         * Porém, a expressão mistura três condições e quatro
+         * resultados.
          *
          * Para entender a regra, é preciso separar mentalmente cada
          * ? e cada :.
@@ -758,7 +780,9 @@ public class A19_OperadorTernario {
             conceitoElseIf = "D";
         }
 
-        System.out.println("Forma adequada (else if): Conceito " + conceitoElseIf);
+        System.out.println(
+                "Forma adequada (else if): Conceito " + conceitoElseIf
+        );
 
         /*
          * O resultado é o mesmo:
@@ -776,7 +800,8 @@ public class A19_OperadorTernario {
         // ❌ EXEMPLOS QUE NÃO COMPILAM
         // -------------------------------------------------
 
-        // idade >= 18 ? System.out.println("Maior") : System.out.println("Menor");
+        // idade >= 18 ? System.out.println("Maior")
+        //         : System.out.println("Menor");
         // → "not a statement": o ternário precisa produzir um valor.
 
         // System.out.println("Idade: " + idade >= 18 ? "Maior" : "Menor");
@@ -799,7 +824,9 @@ public class A19_OperadorTernario {
         double saldoConta = 300.0;
         double valorSaque = 450.0;
 
-        String statusSaque = saldoConta >= valorSaque ? "Saque autorizado" : "Saldo insuficiente";
+        String statusSaque = saldoConta >= valorSaque
+                ? "Saque autorizado"
+                : "Saldo insuficiente";
 
         System.out.println(statusSaque);
         System.out.println("Verificação de saque concluída");
