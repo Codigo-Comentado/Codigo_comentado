@@ -589,7 +589,10 @@ public class A21_While {
             unidadesEmEstoque = unidadesEmEstoque - 1;
         }
 
-        System.out.println("Unidades em estoque: " + unidadesEmEstoque + ". Nenhuma venda realizada.");
+        System.out.println(
+                "Unidades em estoque: " + unidadesEmEstoque
+                        + ". Nenhuma venda realizada."
+        );
 
         /*
          * 0 > 0 → false já na primeira verificação.
@@ -609,7 +612,10 @@ public class A21_While {
         while (saldoDisponivel >= valorParcela) {
             saldoDisponivel = saldoDisponivel - valorParcela;
             parcelasPagas = parcelasPagas + 1;
-            System.out.println("Parcela " + parcelasPagas + " paga. Saldo: R$ " + saldoDisponivel);
+            System.out.println(
+                    "Parcela " + parcelasPagas + " paga. Saldo: R$ "
+                            + saldoDisponivel
+            );
         }
 
         System.out.println("Parcelas pagas com o saldo: " + parcelasPagas);
@@ -642,7 +648,10 @@ public class A21_While {
             mesesNecessarios = mesesNecessarios + 1;
         }
 
-        System.out.println("Meta atingida em " + mesesNecessarios + " meses. Total: R$ " + totalGuardado);
+        System.out.println(
+                "Meta atingida em " + mesesNecessarios + " meses. Total: R$ "
+                        + totalGuardado
+        );
 
         /*
          * 0 → 120 → 240 → 360 → 480 → 600
@@ -660,7 +669,10 @@ public class A21_While {
         int pedidosNaFila = 3;
 
         while (pedidosNaFila > 0) {
-            System.out.println("Exemplo correto: processando pedido. Restam " + pedidosNaFila);
+            System.out.println(
+                    "Exemplo correto: processando pedido. Restam "
+                            + pedidosNaFila
+            );
             pedidosNaFila = pedidosNaFila - 1;
         }
 
@@ -683,7 +695,9 @@ public class A21_While {
         // int pedidosPendentes = 3;
         //
         // while (pedidosPendentes > 0) {
-        //     System.out.println("Processando pedido. Restam " + pedidosPendentes);
+        //     System.out.println(
+        //             "Processando pedido. Restam " + pedidosPendentes
+        //     );
         // }
 
         /*
@@ -767,14 +781,20 @@ public class A21_While {
         int totalUnidades = 0;
         int quantidadeLancamentos = 0;
 
-        System.out.print("Digite a quantidade de unidades vendidas (0 para encerrar): ");
+        System.out.print(
+                "Digite a quantidade de unidades vendidas (0 para"
+                        + " encerrar): "
+        );
         int unidadesVendidas = scanner.nextInt();
 
         while (unidadesVendidas != 0) {
             totalUnidades = totalUnidades + unidadesVendidas;
             quantidadeLancamentos = quantidadeLancamentos + 1;
 
-            System.out.print("Digite a quantidade de unidades vendidas (0 para encerrar): ");
+            System.out.print(
+                    "Digite a quantidade de unidades vendidas (0"
+                            + " para encerrar): "
+            );
             unidadesVendidas = scanner.nextInt();
         }
 
