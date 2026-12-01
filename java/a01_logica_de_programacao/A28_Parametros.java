@@ -128,7 +128,9 @@ public class A28_Parametros {
      * vírgula, e cada um com o seu próprio tipo:
      *
      * static void exibirProduto(String nome, double preco, int estoque) {
-     *     System.out.println(nome + " | R$ " + preco + " | " + estoque + " un.");
+     *     System.out.println(
+     *             nome + " | R$ " + preco + " | " + estoque + " un."
+     *     );
      * }
      *
      * Chamada:
@@ -749,7 +751,10 @@ public class A28_Parametros {
     static void exibirProduto(String nomeProduto, double preco, int estoque) {
         String situacao = estoque > 0 ? "disponível" : "esgotado";
 
-        System.out.println(nomeProduto + " | R$ " + preco + " | " + estoque + " un. | " + situacao);
+        System.out.println(
+                nomeProduto + " | R$ " + preco + " | " + estoque + " un. | "
+                        + situacao
+        );
     }
 
     // Recebe um valor já calculado e exibe como total da compra.
@@ -762,7 +767,10 @@ public class A28_Parametros {
         System.out.println("Tabuada do " + numero + ":");
 
         for (int multiplicador = 1; multiplicador <= 5; multiplicador++) {
-            System.out.println("  " + numero + " x " + multiplicador + " = " + (numero * multiplicador));
+            System.out.println(
+                    "  " + numero + " x " + multiplicador + " = "
+                            + (numero * multiplicador)
+            );
         }
     }
 
@@ -789,7 +797,7 @@ public class A28_Parametros {
      * -------------------------------------------------------------
      * Crie a função:
      *
-     * static void exibirParcelamento(double valorCompra, int quantidadeParcelas)
+     * static void exibirParcelamento(double valorCompra, int parcelas)
      *
      * Ela deve exibir:
      *
