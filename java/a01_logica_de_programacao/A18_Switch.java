@@ -495,8 +495,8 @@ public class A18_Switch {
      * - Não aceita condições compostas.
      * - O switch tradicional não aceita long, float, double ou
      *   boolean.
-     * - Esquecer um break causa fall-through sem nenhum aviso do
-     *   compilador.
+     * - Esquecer um break causa fall-through sem nenhum erro de
+     *   compilação.
      * - Exige escrever break em cada case.
      */
 
