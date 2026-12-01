@@ -718,6 +718,8 @@ public class A22_DoWhile {
             case 3:
                 System.out.println("Transferindo para um atendente...");
                 break;
+            default:
+                System.out.println("Opção não reconhecida");
         }
 
         /*
@@ -739,7 +741,11 @@ public class A22_DoWhile {
          * Resultado: "Iniciando troca de produto..."
          *
          * Quando o do while termina, temos a garantia de que a opção
-         * é 1, 2 ou 3. Por isso, o switch não precisa de default.
+         * é 1, 2 ou 3.
+         *
+         * Mesmo assim, o default foi mantido, como recomendado na
+         * aula de switch: se a validação for alterada no futuro, o
+         * programa continua protegido contra valores inesperados.
          */
 
 
@@ -854,10 +860,14 @@ public class A22_DoWhile {
      *
      *
      * Outra curiosidade: o ponto e vírgula do do while existe
-     * porque, para o Java, toda a estrutura "do { } while ( )" é uma
-     * única instrução, e instruções em Java terminam com ;.
+     * porque essa estrutura termina na CONDIÇÃO, e não no
+     * fechamento de um bloco de chaves.
      *
-     * Já o while comum termina no fechamento das chaves do bloco.
+     * Estruturas que terminam com um bloco, como if, while e for,
+     * não levam ; depois da chave de fechamento.
+     *
+     * Já o do while termina em "while (condicao)", e a regra da
+     * linguagem exige o ; para encerrá-lo.
      */
 
 
