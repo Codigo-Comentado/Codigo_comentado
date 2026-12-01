@@ -662,7 +662,9 @@ public class A23_For {
 
         for (int multiplicador = 1; multiplicador <= 10; multiplicador++) {
             int resultado = numeroTabuada * multiplicador;
-            System.out.println(numeroTabuada + " x " + multiplicador + " = " + resultado);
+            System.out.println(
+                    numeroTabuada + " x " + multiplicador + " = " + resultado
+            );
         }
 
         /*
@@ -680,8 +682,11 @@ public class A23_For {
         int quantidadeParcelas = 4;
         double valorParcela = valorCompra / quantidadeParcelas;
 
-        for (int numeroParcela = 1; numeroParcela <= quantidadeParcelas; numeroParcela++) {
-            System.out.println("Parcela " + numeroParcela + "/" + quantidadeParcelas + ": R$ " + valorParcela);
+        for (int parcela = 1; parcela <= quantidadeParcelas; parcela++) {
+            System.out.println(
+                    "Parcela " + parcela + "/" + quantidadeParcelas + ": R$ "
+                            + valorParcela
+            );
         }
 
         /*
@@ -719,7 +724,10 @@ public class A23_For {
         int totalConvites = 5;
 
         for (int convite = 1; convite <= totalConvites; convite++) {
-            System.out.println("Exemplo correto: convite " + convite + " de " + totalConvites + " enviado");
+            System.out.println(
+                    "Exemplo correto: convite " + convite + " de "
+                            + totalConvites + " enviado"
+            );
         }
 
         /*
@@ -738,7 +746,9 @@ public class A23_For {
         int totalIngressos = 5;
 
         for (int ingresso = 1; ingresso < totalIngressos; ingresso++) {
-            System.out.println("Exemplo incorreto: ingresso " + ingresso + " emitido");
+            System.out.println(
+                    "Exemplo incorreto: ingresso " + ingresso + " emitido"
+            );
         }
 
         /*
@@ -772,7 +782,9 @@ public class A23_For {
         int totalVagas = 3;
 
         for (int vaga = 0; vaga <= totalVagas; vaga++) {
-            System.out.println("Exemplo incorreto: vaga " + vaga + " reservada");
+            System.out.println(
+                    "Exemplo incorreto: vaga " + vaga + " reservada"
+            );
         }
 
         /*
