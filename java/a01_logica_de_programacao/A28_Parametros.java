@@ -867,8 +867,10 @@ public class A28_Parametros {
      * O Java escolhe qual executar de acordo com os argumentos da
      * chamada.
      *
-     * Esse recurso é chamado de SOBRECARGA (overloading) e será
-     * estudado no módulo de Programação Orientada a Objetos.
+     * Esse recurso é chamado de SOBRECARGA (overloading).
+     *
+     * No roadmap, ele aparece no módulo de Programação Orientada a
+     * Objetos, junto com a Sobrecarga de Construtores.
      */
 
 
