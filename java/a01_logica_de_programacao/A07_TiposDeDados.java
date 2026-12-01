@@ -154,16 +154,16 @@ public class A07_TiposDeDados {
      * OS 8 TIPOS PRIMITIVOS
      * -------------------------------------------------------------
      *
-     * TIPO      TAMANHO    O QUE GUARDA               EXEMPLO
+     * TIPO     TAMANHO  O QUE GUARDA             EXEMPLO
      *
-     * byte      8 bits     inteiro pequeno            byte nivel = 3;
-     * short     16 bits    inteiro médio              short ano = 2026;
-     * int       32 bits    inteiro (padrão)           int idade = 28;
-     * long      64 bits    inteiro muito grande       long populacao = 8_100_000_000L;
-     * float     32 bits    decimal (menor precisão)   float peso = 72.5f;
-     * double    64 bits    decimal (padrão)           double saldo = 150.75;
-     * char      16 bits    um único caractere         char categoria = 'A';
-     * boolean   -          true ou false              boolean ativo = true;
+     * byte     8 bits   inteiro pequeno          byte nivel = 3;
+     * short    16 bits  inteiro médio            short ano = 2026;
+     * int      32 bits  inteiro (padrão)         int idade = 28;
+     * long     64 bits  inteiro muito grande     long distancia = 150_000_000L;
+     * float    32 bits  decimal (menos preciso)  float peso = 72.5f;
+     * double   64 bits  decimal (padrão)         double saldo = 150.75;
+     * char     16 bits  um único caractere       char categoria = 'A';
+     * boolean  -        true ou false            boolean ativo = true;
      *
      *
      * Para facilitar, podemos separar em quatro famílias:
@@ -434,8 +434,8 @@ public class A07_TiposDeDados {
      *
      * Também é importante saber que double e float NÃO são
      * adequados para cálculos financeiros que exigem precisão
-     * exata. Para esses casos existe a classe BigDecimal, estudada
-     * mais adiante no roadmap.
+     * exata. Para esses casos, o Java oferece a classe BigDecimal,
+     * criada para representar valores decimais com exatidão.
      */
 
 
@@ -940,7 +940,9 @@ public class A07_TiposDeDados {
         int quantidadeItens = 10;
         double quantidadeItensDecimal = quantidadeItens;
 
-        System.out.println("int convertido para double: " + quantidadeItensDecimal);
+        System.out.println(
+                "int convertido para double: " + quantidadeItensDecimal
+        );
 
         /*
          * O int foi colocado em um double sem nenhum casting.
@@ -982,7 +984,9 @@ public class A07_TiposDeDados {
         int visualizacoes = 2147483647;
         visualizacoes = visualizacoes + 1;
 
-        System.out.println("Visualizações (int com overflow): " + visualizacoes);
+        System.out.println(
+                "Visualizações (int com overflow): " + visualizacoes
+        );
 
         /*
          * O resultado será:
@@ -1074,8 +1078,8 @@ public class A07_TiposDeDados {
          * Para a maioria dos cálculos, essa diferença não importa.
          *
          * Em sistemas financeiros, onde cada centavo precisa estar
-         * correto, utilizamos BigDecimal, que será estudado mais
-         * adiante.
+         * correto, utiliza-se a classe BigDecimal, criada para
+         * cálculos com precisão exata.
          */
 
 
