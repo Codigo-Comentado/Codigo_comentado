@@ -619,7 +619,9 @@ public class A26_EscopoDeVariaveis {
 
             atendimentosDoDia = atendimentosDoDia + 10;
 
-            System.out.println("Dia " + dia + ": " + atendimentosDoDia + " atendimentos");
+            System.out.println(
+                    "Dia " + dia + ": " + atendimentosDoDia + " atendimentos"
+            );
         }
 
         /*
@@ -670,8 +672,12 @@ public class A26_EscopoDeVariaveis {
             }
         }
 
-        System.out.println("Exemplo correto: alunos aprovados = " + totalAprovados);
-        System.out.println("Exemplo correto: existe reprovado? " + existeReprovado);
+        System.out.println(
+                "Exemplo correto: alunos aprovados = " + totalAprovados
+        );
+        System.out.println(
+                "Exemplo correto: existe reprovado? " + existeReprovado
+        );
 
         /*
          * notaAluno       → usada só em cada iteração → dentro do for
@@ -695,7 +701,10 @@ public class A26_EscopoDeVariaveis {
 
             faturamentoAcumulado = faturamentoAcumulado + 2000.0;
 
-            System.out.println("Exemplo incorreto: semana " + semana + ", acumulado R$ " + faturamentoAcumulado);
+            System.out.println(
+                    "Exemplo incorreto: semana " + semana + ", acumulado R$ "
+                            + faturamentoAcumulado
+            );
         }
 
         /*
@@ -732,10 +741,15 @@ public class A26_EscopoDeVariaveis {
         for (int semana = 1; semana <= 4; semana++) {
             faturamentoMes = faturamentoMes + 2000.0;
 
-            System.out.println("Forma adequada: semana " + semana + ", acumulado R$ " + faturamentoMes);
+            System.out.println(
+                    "Forma adequada: semana " + semana + ", acumulado R$ "
+                            + faturamentoMes
+            );
         }
 
-        System.out.println("Forma adequada: faturamento do mês = R$ " + faturamentoMes);
+        System.out.println(
+                "Forma adequada: faturamento do mês = R$ " + faturamentoMes
+        );
 
         /*
          * Declarada ANTES do for, a variável sobrevive entre as
@@ -747,7 +761,9 @@ public class A26_EscopoDeVariaveis {
         // ❌ EXEMPLOS QUE NÃO COMPILAM
         // -------------------------------------------------
 
-        // for (int parcela = 1; parcela <= 3; parcela++) { double valorParcela = 150.0; }
+        // for (int parcela = 1; parcela <= 3; parcela++) {
+        //     double valorParcela = 150.0;
+        // }
         // System.out.println(valorParcela);
         // → cannot find symbol: valorParcela só existia dentro do for.
 
