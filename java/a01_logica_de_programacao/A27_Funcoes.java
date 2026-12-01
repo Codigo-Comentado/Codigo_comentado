@@ -108,7 +108,7 @@ public class A27_Funcoes {
      *   sem criar objetos.
      *
      * → o significado completo de static será estudado no módulo de
-     *   Programação Orientada a Objetos.
+     *   Recursos da Linguagem, em Modificador static.
      *
      * → por enquanto: todas as nossas funções terão static, assim
      *   como o main.
