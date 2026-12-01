@@ -547,7 +547,10 @@ public class A24_Break {
         }
 
         if (pedidoEncontrado) {
-            System.out.println("Pedido " + codigoProcurado + " encontrado após " + verificacoes + " verificações");
+            System.out.println(
+                    "Pedido " + codigoProcurado + " encontrado após "
+                            + verificacoes + " verificações"
+            );
         } else {
             System.out.println("Pedido " + codigoProcurado + " não encontrado");
         }
@@ -579,7 +582,9 @@ public class A24_Break {
             }
         }
 
-        System.out.println("Primeiro múltiplo de 7 a partir de 50: " + primeiroMultiplo);
+        System.out.println(
+                "Primeiro múltiplo de 7 a partir de 50: " + primeiroMultiplo
+        );
 
         /*
          * 50 % 7 → 1
@@ -602,12 +607,19 @@ public class A24_Break {
             double valorSaque = 120.0;
 
             if (valorSaque > saldoConta) {
-                System.out.println("Saque " + saqueAtual + " recusado: saldo insuficiente. Operação encerrada.");
+                System.out.println(
+                        "Saque " + saqueAtual
+                                + " recusado: saldo insuficiente. Operação"
+                                + " encerrada."
+                );
                 break;
             }
 
             saldoConta = saldoConta - valorSaque;
-            System.out.println("Saque " + saqueAtual + " realizado. Saldo: R$ " + saldoConta);
+            System.out.println(
+                    "Saque " + saqueAtual + " realizado. Saldo: R$ "
+                            + saldoConta
+            );
 
             saqueAtual++;
         }
@@ -635,7 +647,9 @@ public class A24_Break {
                     break;
                 }
 
-                System.out.println("Andar " + andar + ", sala " + sala + " vistoriada");
+                System.out.println(
+                        "Andar " + andar + ", sala " + sala + " vistoriada"
+                );
             }
         }
 
@@ -661,15 +675,24 @@ public class A24_Break {
 
             if (temperaturaAtual > temperaturaLimite) {
                 alarmeAcionado = true;
-                System.out.println("Exemplo correto: leitura " + leitura + " = " + temperaturaAtual + "°C. Alarme acionado!");
+                System.out.println(
+                        "Exemplo correto: leitura " + leitura + " = "
+                                + temperaturaAtual + "°C. Alarme acionado!"
+                );
                 break;
             }
 
-            System.out.println("Exemplo correto: leitura " + leitura + " = " + temperaturaAtual + "°C");
+            System.out.println(
+                    "Exemplo correto: leitura " + leitura + " = "
+                            + temperaturaAtual + "°C"
+            );
         }
 
         if (!alarmeAcionado) {
-            System.out.println("Exemplo correto: temperatura dentro do limite em todas as leituras");
+            System.out.println(
+                    "Exemplo correto: temperatura dentro do limite"
+                            + " em todas as leituras"
+            );
         }
 
         /*
@@ -704,7 +727,9 @@ public class A24_Break {
                 break;
             }
 
-            System.out.println("Exemplo incorreto: tentativa de login " + tentativaLogin);
+            System.out.println(
+                    "Exemplo incorreto: tentativa de login " + tentativaLogin
+            );
 
             if (tentativaLogin == 2) {
                 senhaCorreta = true;
@@ -741,7 +766,9 @@ public class A24_Break {
 
         while (tentativaAcesso <= 3 && !acessoLiberado && !contaBloqueada) {
 
-            System.out.println("Forma adequada: tentativa de login " + tentativaAcesso);
+            System.out.println(
+                    "Forma adequada: tentativa de login " + tentativaAcesso
+            );
 
             if (tentativaAcesso == 2) {
                 acessoLiberado = true;
@@ -768,7 +795,7 @@ public class A24_Break {
         // -------------------------------------------------
 
         // if (saldoConta < 0) { break; }
-        // → "break outside switch or loop": break só funciona em laço ou switch.
+        // → "break outside switch or loop": só vale em laço ou switch.
 
         // while (true) { break; System.out.println("Nunca executa"); }
         // → "unreachable statement": nada pode vir logo após o break.
@@ -787,7 +814,10 @@ public class A24_Break {
         for (int caixa = 1; caixa <= 10; caixa++) {
 
             if (caixa == 3) {
-                System.out.println("Caixa " + caixa + " com defeito. Inspeção interrompida.");
+                System.out.println(
+                        "Caixa " + caixa
+                                + " com defeito. Inspeção interrompida."
+                );
                 break;
             }
 
