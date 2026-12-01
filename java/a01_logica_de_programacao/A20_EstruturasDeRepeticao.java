@@ -565,7 +565,9 @@ public class A20_EstruturasDeRepeticao {
         int numeroCliente = 1;
 
         while (numeroCliente <= 3) {
-            System.out.println("Lembrete enviado para o cliente " + numeroCliente);
+            System.out.println(
+                    "Lembrete enviado para o cliente " + numeroCliente
+            );
             numeroCliente = numeroCliente + 1;
         }
 
@@ -592,11 +594,16 @@ public class A20_EstruturasDeRepeticao {
         int contador = 1;
 
         while (contador <= 5) {
-            System.out.println("Iteração " + contador + ": " + contador + " <= 5 → true");
+            System.out.println(
+                    "Iteração " + contador + ": " + contador + " <= 5 → true"
+            );
             contador = contador + 1;
         }
 
-        System.out.println("Com contador = " + contador + ": " + contador + " <= 5 → false. Fim do laço.");
+        System.out.println(
+                "Com contador = " + contador + ": " + contador
+                        + " <= 5 → false. Fim do laço."
+        );
 
         /*
          * O laço executou 5 iterações.
@@ -668,11 +675,16 @@ public class A20_EstruturasDeRepeticao {
         int totalParcelas = 4;
 
         while (parcelaAtual <= totalParcelas) {
-            System.out.println("Exemplo correto: parcela " + parcelaAtual + " de " + totalParcelas + " registrada");
+            System.out.println(
+                    "Exemplo correto: parcela " + parcelaAtual + " de "
+                            + totalParcelas + " registrada"
+            );
             parcelaAtual = parcelaAtual + 1;
         }
 
-        System.out.println("Exemplo correto: todas as parcelas foram registradas");
+        System.out.println(
+                "Exemplo correto: todas as parcelas foram registradas"
+        );
 
         /*
          * O laço possui início, condição e fim claros:
@@ -758,7 +770,10 @@ public class A20_EstruturasDeRepeticao {
         int lembreteEnviado = 1;
 
         while (lembreteEnviado < 3) {
-            System.out.println("Exemplo incorreto: lembrete " + lembreteEnviado + " enviado");
+            System.out.println(
+                    "Exemplo incorreto: lembrete " + lembreteEnviado
+                            + " enviado"
+            );
             lembreteEnviado = lembreteEnviado + 1;
         }
 
