@@ -434,8 +434,8 @@ public class A07_TiposDeDados {
      *
      * Também é importante saber que double e float NÃO são
      * adequados para cálculos financeiros que exigem precisão
-     * exata. Para esses casos existe a classe BigDecimal, estudada
-     * mais adiante no roadmap.
+     * exata. Para esses casos, o Java oferece a classe BigDecimal,
+     * criada para representar valores decimais com exatidão.
      */
 
 
@@ -1078,8 +1078,8 @@ public class A07_TiposDeDados {
          * Para a maioria dos cálculos, essa diferença não importa.
          *
          * Em sistemas financeiros, onde cada centavo precisa estar
-         * correto, utilizamos BigDecimal, que será estudado mais
-         * adiante.
+         * correto, utiliza-se a classe BigDecimal, criada para
+         * cálculos com precisão exata.
          */
 
 
