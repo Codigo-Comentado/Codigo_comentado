@@ -573,7 +573,9 @@ public class A22_DoWhile {
         int totalRodadas = 3;
 
         do {
-            System.out.println("Iniciando rodada " + rodada + " de " + totalRodadas);
+            System.out.println(
+                    "Iniciando rodada " + rodada + " de " + totalRodadas
+            );
             rodada = rodada + 1;
         } while (rodada <= totalRodadas);
 
@@ -592,7 +594,10 @@ public class A22_DoWhile {
             tentativaConexao = tentativaConexao + 1;
             conectado = tentativaConexao == tentativaQueConecta;
 
-            System.out.println("Tentativa " + tentativaConexao + ": " + (conectado ? "conectado" : "falhou"));
+            System.out.println(
+                    "Tentativa " + tentativaConexao + ": "
+                            + (conectado ? "conectado" : "falhou")
+            );
         } while (!conectado);
 
         /*
@@ -618,7 +623,9 @@ public class A22_DoWhile {
             estoqueProduto = estoqueProduto - 1;
         } while (estoqueProduto > 0);
 
-        System.out.println("Exemplo incorreto: estoque final = " + estoqueProduto);
+        System.out.println(
+                "Exemplo incorreto: estoque final = " + estoqueProduto
+        );
 
         /*
          * O resultado será:
@@ -651,7 +658,9 @@ public class A22_DoWhile {
             estoqueDisponivel = estoqueDisponivel - 1;
         }
 
-        System.out.println("Forma adequada: estoque final = " + estoqueDisponivel);
+        System.out.println(
+                "Forma adequada: estoque final = " + estoqueDisponivel
+        );
 
         /*
          * Com while, a condição 0 > 0 é testada antes.
@@ -749,7 +758,9 @@ public class A22_DoWhile {
             resposta = scanner.nextInt();
         } while (resposta == 1);
 
-        System.out.println("Total de pedidos registrados: " + pedidosRegistrados);
+        System.out.println(
+                "Total de pedidos registrados: " + pedidosRegistrados
+        );
 
         /*
          * O primeiro pedido é sempre registrado.
