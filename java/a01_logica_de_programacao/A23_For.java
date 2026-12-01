@@ -939,8 +939,10 @@ public class A23_For {
      *
      *
      * Existe também uma versão do for criada para percorrer
-     * coleções de dados, chamada de for-each (for aprimorado). Ela
-     * será estudada junto com vetores.
+     * coleções de dados, chamada de for-each (for aprimorado).
+     *
+     * No roadmap, ela aparece no módulo de Collections Framework,
+     * em Enhanced For Loop.
      */
 
 
