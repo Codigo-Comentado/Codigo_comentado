@@ -535,14 +535,19 @@ public class A25_Continue {
 
         for (int numeroPedido = 1; numeroPedido <= 8; numeroPedido++) {
 
-            boolean pedidoCancelado = numeroPedido == 2 || numeroPedido == 5 || numeroPedido == 6;
+            boolean pedidoCancelado =
+                    numeroPedido == 2 || numeroPedido == 5 || numeroPedido == 6;
 
             if (pedidoCancelado) {
-                System.out.println("Pedido " + numeroPedido + " cancelado. Ignorando.");
+                System.out.println(
+                        "Pedido " + numeroPedido + " cancelado. Ignorando."
+                );
                 continue;
             }
 
-            System.out.println("Pedido " + numeroPedido + " enviado para separação");
+            System.out.println(
+                    "Pedido " + numeroPedido + " enviado para separação"
+            );
             pedidosProcessados++;
         }
 
@@ -617,7 +622,10 @@ public class A25_Continue {
             somaPositivos = somaPositivos + valorMovimentacao;
         }
 
-        System.out.println("Exemplo correto (continue): soma dos positivos = " + somaPositivos);
+        System.out.println(
+                "Exemplo correto (continue): soma dos positivos = "
+                        + somaPositivos
+        );
 
         /*
          * Valores: 50, -20, 30, -10, 40
@@ -661,7 +669,10 @@ public class A25_Continue {
             somaComBreak = somaComBreak + valorMovimentacao;
         }
 
-        System.out.println("Exemplo incorreto (break): soma dos positivos = " + somaComBreak);
+        System.out.println(
+                "Exemplo incorreto (break): soma dos positivos = "
+                        + somaComBreak
+        );
 
         /*
          * O resultado será:
@@ -697,12 +708,16 @@ public class A25_Continue {
             verificacoes++;
 
             if (codigo == codigoProcurado) {
-                System.out.println("Exemplo incorreto: código " + codigo + " encontrado");
+                System.out.println(
+                        "Exemplo incorreto: código " + codigo + " encontrado"
+                );
                 continue;
             }
         }
 
-        System.out.println("Exemplo incorreto: verificações realizadas = " + verificacoes);
+        System.out.println(
+                "Exemplo incorreto: verificações realizadas = " + verificacoes
+        );
 
         /*
          * O código foi encontrado na 3ª verificação.
